@@ -1,0 +1,6 @@
+gradio
+openai
+sentence-transformers
+langchain-text-splitters
+numpy
+requests
